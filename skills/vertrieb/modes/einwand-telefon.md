@@ -43,7 +43,11 @@ Stimme: eine deutsche Stimme, die zur Rolle passt (Alter, Ton). Sprache des Agen
 **Sonst** führ den Menschen durch, Schritt für Schritt, und gib Prompt und erste Nachricht als Blöcke zum Kopieren:
 1. ElevenLabs öffnen, Bereich Agents, neuen Agenten anlegen (leere Vorlage).
 2. System-Prompt und erste Nachricht einfügen, Sprache Deutsch, Stimme wählen.
-3. Speichern bzw. veröffentlichen.
+3. Beim Sprachmodell ein schnelles Modell wählen, sonst entstehen am Telefon lange Pausen.
+4. Das eingebaute Werkzeug zum Auflegen (End call) einschalten, damit der Kunde bei „Stopp“ oder am Gesprächsende wirklich auflegt.
+5. Speichern bzw. veröffentlichen.
+
+Mit verbundenem ElevenLabs-Werkzeug gelten Punkt 3 und 4 genauso: schnelles Modell setzen, Auflegen einschalten.
 
 Die Menünamen können sich bei ElevenLabs ändern. Beschreib im Zweifel, was er sucht, statt eines genauen Klickpfads.
 
