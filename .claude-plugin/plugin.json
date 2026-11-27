@@ -1,7 +1,7 @@
 {
   "name": "vertrieb",
-  "description": "Übernimmt die Akquise: Gesprächsvorbereitung, Angebot mit drei Paketen, Preis-Kalkulator, Nachfassen, Kaltakquise und Einwand-Trainer.",
-  "version": "1.0.0",
+  "description": "Übernimmt die Akquise: Gesprächsvorbereitung, Angebot mit drei Paketen, Preis-Kalkulator, Nachfassen, Kaltakquise, Einwand-Trainer (auch als Anruf) und Pipeline-Briefing.",
+  "version": "1.1.0",
   "author": {
     "name": "Christopher Thanisch",
     "url": "https://thanisch.co"
@@ -19,6 +19,9 @@
     "kaltakquise",
     "selbststaendig",
     "deutsch",
-    "claude-skills"
+    "claude-skills",
+    "pipeline",
+    "google-sheets",
+    "elevenlabs"
   ]
 }

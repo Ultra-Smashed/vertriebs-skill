@@ -1,6 +1,6 @@
 # Vertriebs-Skill
 
-Ein Skill für Claude. Der Vertriebs-Skill nimmt dir die Akquise ab: Er recherchiert Kunden vor dem Erstgespräch, macht aus Notizen ein Angebot mit drei Paketen, rechnet deinen Mindestpreis aus, fasst nach, ohne zu nerven, und schreibt Kaltakquise-Nachrichten. Der Einwand-Trainer spielt deinen schwierigsten Kunden und zeigt dir danach, wo du eingeknickt bist. Kostenlos, MIT-Lizenz.
+Ein Skill für Claude. Der Vertriebs-Skill nimmt dir die Akquise ab: Er recherchiert Kunden vor dem Erstgespräch, macht aus Notizen ein Angebot mit drei Paketen, rechnet deinen Mindestpreis aus, fasst nach, ohne zu nerven, schreibt Kaltakquise-Nachrichten und sagt dir jeden Morgen, wen du heute anschreiben musst. Der Einwand-Trainer spielt deinen schwierigsten Kunden, im Chat oder als echter Anruf, und zeigt dir danach, wo du eingeknickt bist. Kostenlos, MIT-Lizenz.
 
 | Modul | Was es macht |
 | --- | --- |
@@ -10,6 +10,8 @@ Ein Skill für Claude. Der Vertriebs-Skill nimmt dir die Akquise ab: Er recherch
 | **Nachfassen** | Drei Nachrichten an Tag 3, 7 und 14, jede mit einem eigenen Anlass statt „wollte nur mal nachhaken“. |
 | **Einwand-Trainer** | Claude spielt den Kunden: „zu teuer“, „ich muss noch überlegen“. Danach bekommst du eine Note, die Stelle, an der du eingeknickt bist, und bessere Antworten. |
 | **Kaltakquise** | Für jede Firma auf deiner Liste ein echter Aufhänger und eine kurze Nachricht. Mit Hinweis, wo E-Mail-Werbung in Deutschland Grenzen hat. |
+| **Einwand-Trainer am Telefon** | Derselbe Kunde als Sprachagent bei ElevenLabs. Ohne Telefonnummer im Browser oder mit Twilio-Nummer als echter Anruf auf dein Handy. Danach Auswertung mit Redeanteil. |
+| **Pipeline-Briefing** | Deine Interessenten in einem Google Sheet. Jeden Morgen: wer heute dran ist, was überfällig ist, was eingeschlafen ist, mit fertigen Nachrichten. Ein Skript rechnet Fristen und Pipeline-Wert. |
 
 ## Installation
 
@@ -59,6 +61,10 @@ Einfach schreiben, was du brauchst, zum Beispiel:
 
 > Spiel meinen schwierigsten Kunden. Ich verkaufe ein Website-Paket für 4.900 Euro.
 
+> Richte meine Pipeline in Google Sheets ein und mach mir jeden Morgen ein Briefing.
+
+> Bau den Einwand-Trainer als Sprachagent und lass ihn mich anrufen.
+
 Der Skill erfindet keine Referenzen, Zahlen oder Kundenstimmen. Fehlt ein Beweis, lässt er eine markierte Lücke. Die füllst du mit etwas Echtem.
 
 ## Dateien
@@ -67,6 +73,7 @@ Der Skill erfindet keine Referenzen, Zahlen oder Kundenstimmen. Fehlt ein Beweis
 skills/vertrieb/SKILL.md            Ablauf, Module, Regeln
 skills/vertrieb/modes/               eine Anleitung pro Modul
 skills/vertrieb/scripts/             Hilfsskripte (Python 3, ohne Zusatzpakete)
+skills/vertrieb/vorlagen/            Pipeline-Vorlage als CSV für Google Sheets
 vertrieb.zip                       derselbe Skill-Ordner als ZIP für die Claude-App
 .claude-plugin/                     plugin.json, marketplace.json
 ```

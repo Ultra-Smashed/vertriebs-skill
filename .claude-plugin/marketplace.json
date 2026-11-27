@@ -9,7 +9,7 @@
   "plugins": [
     {
       "name": "vertrieb",
-      "description": "Übernimmt die Akquise: Gesprächsvorbereitung, Angebot mit drei Paketen, Preis-Kalkulator, Nachfassen, Kaltakquise und Einwand-Trainer.",
+      "description": "Übernimmt die Akquise: Gesprächsvorbereitung, Angebot mit drei Paketen, Preis-Kalkulator, Nachfassen, Kaltakquise, Einwand-Trainer (auch als Anruf) und Pipeline-Briefing.",
       "source": "./",
       "category": "productivity"
     }

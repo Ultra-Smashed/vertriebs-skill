@@ -1,6 +1,6 @@
 ---
 name: vertrieb
-description: "Übernimmt die Akquise für Selbstständige und kleine Unternehmen. Sechs Module. Gesprächsvorbereitung (Kunden recherchieren, Fragen fürs Erstgespräch), Angebot aus Gesprächsnotizen mit drei Paketen, Preis-Kalkulator (Mindest-Stundensatz und Projektpreis), Nachfassen ohne zu nerven, Kaltakquise-Nachrichten und Einwand-Trainer (Claude spielt den schwierigen Kunden und gibt danach Feedback). Benutze diesen Skill immer, wenn jemand Akquise, Vertrieb, Verkaufsgespräch, Erstgespräch, Discovery Call, Angebot schreiben, Preis kalkulieren, Stundensatz, nachfassen, Follow-up, Kunde meldet sich nicht, Kaltakquise, LinkedIn-Nachricht an Interessenten, Einwände, „zu teuer“ oder Verhandlung üben erwähnt, auch bei „help me sell“, „write a proposal“."
+description: "Übernimmt die Akquise für Selbstständige und kleine Unternehmen. Acht Module: Gesprächsvorbereitung (Kunden recherchieren, Fragen fürs Erstgespräch), Angebot mit drei Paketen aus Gesprächsnotizen, Preis-Kalkulator (Mindest-Stundensatz), Nachfassen ohne zu nerven, Kaltakquise, Einwand-Trainer (Claude spielt den schwierigen Kunden, danach Feedback), Einwand-Trainer am Telefon (Sprachagent bei ElevenLabs, im Browser oder als echter Anruf) und Pipeline-Briefing (Interessenten im Google Sheet, jeden Morgen: wen heute anschreiben, mit fertigen Nachrichten). Benutze diesen Skill immer bei Akquise, Vertrieb, Verkaufsgespräch, Erstgespräch, Discovery Call, Angebot schreiben, Preis oder Stundensatz kalkulieren, nachfassen, Follow-up, Kunde meldet sich nicht, Kaltakquise, Einwände, „zu teuer“, Verhandlung üben, Sprachagent, ElevenLabs, Pipeline, CRM, Leadliste, „wen soll ich heute anschreiben“ oder Morgen-Briefing, auch bei „help me sell“, „write a proposal“."
 ---
 
 # Vertriebs-Skill
@@ -17,6 +17,8 @@ Vom ersten Kontakt bis zum fertigen Angebot. Für Selbstständige und kleine Unt
 | **Nachfassen** | Kunde meldet sich nicht, Angebot liegt seit Tagen | `modes/nachfassen.md` |
 | **Einwand-Trainer** | „zu teuer“, Verhandlung üben, Rollenspiel | `modes/einwand-trainer.md` |
 | **Kaltakquise** | Erstnachricht an Leads, LinkedIn, E-Mail | `modes/kaltakquise.md` |
+| **Einwand-Trainer am Telefon** | „ruf mich an“, mit Stimme üben, Sprachagent | `modes/einwand-telefon.md` |
+| **Pipeline-Briefing** | „wen heute anschreiben?“, Pipeline, Leads im Google Sheet, Status ändern | `modes/pipeline.md` |
 
 Ist unklar, welches Modul passt, nimm das naheliegendste und frag nicht nach.
 
@@ -34,7 +36,7 @@ Steht das schon im Gespräch, in einer Projektdatei oder in deinem Gedächtnis, 
 - **Konkret statt Floskeln.** Keine Sätze wie „Ich hoffe, diese Nachricht erreicht Sie gut“. Jeder Satz muss für den Kunden einen Grund haben.
 - **Nutzen in Kundensprache.** Nicht „SEO-Optimierung“, sondern „mehr Anfragen über Google“.
 - **Nichts erfinden.** Keine Referenzen, Zahlen oder Kundenstimmen, die der Mensch nicht genannt hat. Fehlt ein Beweis, lass eine Lücke `[Referenz einsetzen]` und sag es.
-- **Rechnen mit Code** (Preise, Pakete, Rabatte).
+- **Rechnen mit Code** (Preise, Pakete, Rabatte, Pipeline-Werte und Fristen).
 - **Ehrlich.** Keine Druckmittel wie falsche Verknappung („nur noch heute“), wenn sie nicht stimmen.
 
 ## Abgeben
