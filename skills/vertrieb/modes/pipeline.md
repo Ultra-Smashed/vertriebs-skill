@@ -25,8 +25,9 @@ Die Vorlage liegt als `vorlagen/pipeline-vorlage.csv` bei.
 
 1. Gibt es schon ein Sheet? Dann lies es und prüfe die Spalten. Fehlen welche, schlag vor, sie hinten anzuhängen, und benenne nichts ohne Rückfrage um.
 2. Gibt es keins: Ist ein Google-Drive-Werkzeug verbunden, lege das Sheet „Vertriebs-Pipeline“ aus der Vorlage an und gib den Link aus. Sonst: Vorlage als CSV ausgeben mit dem Hinweis „In Google Sheets: Datei → Importieren → Hochladen“.
-3. Bestehende Kontakte übernehmen: Der Mensch kann eine Liste, E-Mails oder Notizen schicken. Daraus werden Zeilen. Unklare Stufen und Werte nicht raten, sondern leer lassen und am Ende in einer Liste nachfragen.
-4. Biete an, das Briefing als **geplante Aufgabe** anzulegen (werktags morgens, Vorschlag 7:30), wenn die Umgebung geplante Aufgaben kann. Der Auftrag der Aufgabe: „Pipeline-Briefing aus dem Sheet Vertriebs-Pipeline erstellen“ plus der Link zum Sheet. Kann sie es nicht, sag, dass „Pipeline-Briefing“ morgens als Nachricht reicht.
+3. **Leads aus dem Lead-Finder:** Liegt eine `leads.csv` vom Skill `lead-finder` vor, erzeugt `python3 scripts/leads.py pipeline leads.csv --min-score 60 --out pipeline-neu.csv` (Skript im Lead-Finder) fertige Zeilen in genau diesen Spalten. Unten anhängen, Dubletten über den Kontakt auslassen.
+4. Bestehende Kontakte übernehmen: Der Mensch kann eine Liste, E-Mails oder Notizen schicken. Daraus werden Zeilen. Unklare Stufen und Werte nicht raten, sondern leer lassen und am Ende in einer Liste nachfragen.
+5. Biete an, das Briefing als **geplante Aufgabe** anzulegen (werktags morgens, Vorschlag 7:30), wenn die Umgebung geplante Aufgaben kann. Der Auftrag der Aufgabe: „Pipeline-Briefing aus dem Sheet Vertriebs-Pipeline erstellen“ plus der Link zum Sheet. Kann sie es nicht, sag, dass „Pipeline-Briefing“ morgens als Nachricht reicht.
 
 ## Briefing erstellen
 

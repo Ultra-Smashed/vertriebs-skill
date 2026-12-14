@@ -22,6 +22,8 @@ Vom ersten Kontakt bis zum fertigen Angebot. Für Selbstständige und kleine Unt
 
 Ist unklar, welches Modul passt, nimm das naheliegendste und frag nicht nach.
 
+**Leads finden** übernimmt der Skill `lead-finder` im selben Plugin: Er sucht in sozialen Medien nach Menschen, die gerade über das Problem reden, das der Mensch löst, und schreibt ihnen. Will der Mensch neue Kontakte statt eine vorhandene Liste zu bearbeiten („finde mir Kunden“, „ich habe keine Leads“), verweise auf `/lead-finder` oder nutze ihn, wenn er installiert ist. Seine Leads landen über `leads.py pipeline` im Pipeline-Sheet.
+
 ## Vor dem ersten Modul: Wer verkauft hier?
 
 Gute Vertriebsarbeit braucht drei Dinge über den Menschen. Frag sie nur, wenn sie fehlen und das Modul sie braucht, in einer Nachricht:

@@ -6,6 +6,8 @@ Ziel: Erstnachrichten, die gelesen und beantwortet werden, weil jede einzelne ze
 
 Eine Liste von Leads (Name, Firma, Website oder LinkedIn-Profil, als Text, CSV oder Tabelle) und das Angebot des Menschen. Kanal: E-Mail oder LinkedIn.
 
+Hat der Mensch noch keine Liste, findet der Skill `lead-finder` im selben Plugin passende Leads in sozialen Medien, jeweils mit dem Zitat, in dem sie ihr Problem selbst beschreiben. Dessen Nachrichten beginnen mit diesem Zitat; für Firmenlisten ohne Zitat bleibt dieses Modul zuständig.
+
 ## Ablauf je Lead
 
 1. **Aufhänger finden** (Websuche, falls verfügbar): ein aktueller, konkreter Anlass, z. B. neuer Standort, Stellenanzeige, Beitrag der Person, Auffälligkeit auf der Website. Nicht erfinden; ohne echten Aufhänger als „allgemein“ markieren.
